@@ -4,7 +4,7 @@ import "core:testing"
 
 @(test)
 cd_common_prefix_ignores_case :: proc(t: ^testing.T) {
-	testing.expect_value(t, cd_common_prefix([]string{"hw_calendar", "HW_clips", "hw_cal_old"}), 4)
+	testing.expect_value(t, cd_common_prefix([]string{"project_alpha", "PROJECT_beta", "project_archive"}), 8)
 	testing.expect_value(t, cd_common_prefix([]string{"alpha"}), 5)
 	testing.expect_value(t, cd_common_prefix([]string{"alpha", "beta"}), 0)
 }
